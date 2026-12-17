@@ -1,0 +1,1030 @@
+
+/* PALETA DE COLORES */
+
+:root {
+    --color-aqua: #79CFC5;
+    --color-celeste: #A9DCEB;
+    --color-rosa: #F18FA8;
+    --color-amarillo: #F8D66D;
+    --color-crema: #FFF7E6;
+    --color-violeta: #44345C;
+}
+
+/* PALETA DEL MODO NAVIDEÑO */
+
+body.navidad {
+    --color-aqua: #B8D8C0;
+    --color-celeste: #E2F1E5;
+    --color-rosa: #C85C5C;
+    --color-amarillo: #E8C978;
+    --color-crema: #FFF8E9;
+    --color-violeta: #5B3444;
+}
+
+/* CONFIGURACION GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-crema);
+    color: var(--color-violeta);
+    font-family: 'Nunito', sans-serif;
+}
+
+/* Tipografía para los títulos */
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Lilita One', cursive;
+    font-weight: 400;
+}
+
+/* Los controles también utilizan Nunito */
+button, input, textarea, select {
+    font-family: 'Nunito', sans-serif;
+}
+
+/* ENCABEZADO */
+
+.encabezado {
+    background-color: var(--color-aqua);
+    padding: 20px 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-family: 'Lilita One', cursive;
+    font-size: 30px;
+    font-weight: 400;
+    color: var(--color-violeta);
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    display: block;
+}
+
+
+.navegacion {
+    display: flex;
+    gap: 25px;
+}
+
+.navegacion a {
+    color: var(--color-violeta);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navegacion a:hover {
+    color: white;
+}
+
+/* PORTADA */
+
+.portada {
+    min-height: 480px;
+    padding: 70px 10%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+
+    background-color: var(--color-celeste);
+}
+
+.portada-texto {
+    max-width: 550px;
+}
+
+.etiqueta {
+    background-color: var(--color-amarillo);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.portada h1 {
+    font-size: 46px;
+    margin: 25px 0 15px;
+}
+
+.portada p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* BOTON */
+
+.boton-menu {
+    display: inline-block;
+    background-color: var(--color-violeta);
+    color: white;
+
+    padding: 14px 24px;
+    border-radius: 30px;
+
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.boton-menu:hover {
+    background-color: var(--color-rosa);
+    color: var(--color-violeta);
+}
+
+
+/* MASCOTA */
+
+.mascota {
+    flex: 0 0 42%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+.mascota img {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+
+    display: block;
+    object-fit: contain;
+
+    filter: drop-shadow(5px 8px 5px rgba(68, 52, 92, 0.18));
+}
+
+.mascota p {
+    font-size: 18px;
+    font-weight: bold;
+    color: var(--color-violeta);
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+
+/* PIE DE PAGINA */
+
+.pie-pagina {
+    background-color: var(--color-violeta);
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.personajes-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.personajes-footer img {
+    width: 220px;
+    height: auto;
+    max-width: 80%;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 480px) {
+    .personajes-footer img {
+        width: 180px;
+    }
+}
+
+.pie-pagina h3 {
+    color: var(--color-amarillo);
+    font-size: 23px;
+    margin: 5px 0;
+}
+
+.pie-pagina p {
+    margin: 0;
+    font-weight: 600;
+}
+
+.detalle-footer {
+    color: var(--color-rosa);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* SECCION DEL MENU */
+
+.seccion-menu {
+    padding: 80px 8%;
+    background-color: var(--color-crema);
+}
+
+.titulo-menu {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-menu h2 {
+    font-size: 38px;
+    margin: 20px 0 10px;
+}
+
+.titulo-menu p {
+    font-size: 16px;
+}
+
+/* CONTENEDOR DE PRODUCTOS */
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(3, 280px);
+    justify-content: center;
+    gap: 30px;
+}
+
+/* TARJETAS */
+
+.producto {
+    background-color: white;
+    width: 280px;
+    border: 2px solid rgba(121, 207, 197, 0.25);
+    border-radius: 25px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(68, 52, 92, 0.12);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(68, 52, 92, 0.20);
+    border-color: var(--color-rosa);
+}
+
+
+/* IMAGENES PROVISIONALES */
+
+.producto-imagen {
+    height: 190px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 85px;
+}
+
+.imagen-cafe {
+    background-color: var(--color-aqua);
+}
+
+.imagen-fria {
+    background-color: var(--color-rosa);
+}
+
+.imagen-dulce {
+    background-color: var(--color-amarillo);
+}
+
+/* INFORMACION */
+
+.producto-info {
+    padding: 22px;
+}
+
+.producto-info h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.producto-info p {
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 42px;
+}
+
+.precio {
+    display: block;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+
+/* BOTONES DE PRODUCTOS */
+
+.boton-agregar {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--color-violeta);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.2s ease;
+}
+
+
+.boton-agregar:hover {
+    background-color: var(--color-aqua);
+    color: var(--color-violeta);
+    transform: translateY(-2px);
+}
+
+/* BOTÓN: PRODUCTO AGREGADO */
+
+.boton-agregar.agregado {
+    background-color: var(--color-aqua);
+    color: var(--color-violeta);
+    transform: scale(0.96);
+}
+
+/* TARJETA: ANIMACIÓN DE CONFIRMACIÓN */
+
+.producto.producto-agregado {
+    border-color: var(--color-aqua);
+    box-shadow: 0 0 18px rgba(121, 207, 197, 0.45);
+}
+
+
+.boton-agregar:active {
+    transform: scale(0.96);
+}
+
+.boton-agregar:focus-visible {
+    outline: 3px solid var(--color-rosa);
+    outline-offset: 3px;
+}
+
+
+/* CARRITO */
+
+.seccion-carrito {
+    padding: 70px 20px;
+    background-color: #A9DCEB;
+    text-align: center;
+}
+
+.carrito-contenido {
+    max-width: 650px;
+    margin: 35px auto 0;
+    padding: 30px;
+    background-color: #FFF7E6;
+    border: 3px solid #44345C;
+    border-radius: 25px;
+    box-shadow: 6px 6px 0px #44345C;
+}
+
+#lista-carrito {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#lista-carrito li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color: #79CFC5;
+    border-radius: 12px;
+    color: #44345C;
+    font-weight: bold;
+}
+
+
+/* BOTON ELIMINAR PRODUCTOS */
+
+.boton-eliminar {
+    padding: 9px 16px;
+    background-color: var(--color-rosa);
+    color: var(--color-violeta);
+    border: 2px solid var(--color-violeta);
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.boton-eliminar:hover {
+    background-color: var(--color-violeta);
+    color: white;
+    transform: scale(1.05);
+}
+
+.boton-eliminar:active {
+    transform: scale(0.95);
+}
+
+
+#lista-carrito .carrito-vacio {
+    justify-content: center;
+    background-color: #F8D66D;
+}
+
+.carrito-total {
+    margin-top: 25px;
+    padding: 15px;
+    border-top: 2px dashed #44345C;
+    color: #44345C;
+}
+
+.boton-vaciar {
+    padding: 12px 25px;
+    background-color: #F18FA8;
+    color: #44345C;
+    border: 2px solid #44345C;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-vaciar:hover {
+    transform: translateY(-3px);
+    background-color: #F8D66D;
+}
+
+/* SECCION NOSOTROS */
+
+.seccion-nosotros {
+    padding: 80px 8%;
+    background-color: #FFF7E6;
+}
+
+.nosotros-contenido {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.nosotros-imagen {
+    min-width: 280px;
+    width: 40%;
+    height: 350px;
+    background-color: #79CFC5;
+    border: 4px solid #44345C;
+    border-radius: 30px;
+    box-shadow: 8px 8px 0 #F18FA8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #44345C;
+}
+
+.nosotros-imagen span {
+    font-size: 110px;
+}
+
+.nosotros-imagen p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nosotros-texto {
+    max-width: 550px;
+    color: #44345C;
+}
+
+.nosotros-texto h2 {
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.nosotros-texto p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.frase-nosotros {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background-color: #F8D66D;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+
+/* SECCION CONTACTO */
+
+.seccion-contacto {
+    padding: 80px 8%;
+    background-color: #A9DCEB;
+}
+
+.contacto-contenido {
+    max-width: 1000px;
+    margin: 40px auto 0;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 35px;
+}
+
+.formulario-contacto,
+.contacto-info {
+    padding: 30px;
+    background-color: #FFF7E6;
+    border: 3px solid #44345C;
+    border-radius: 25px;
+    box-shadow: 6px 6px 0 #44345C;
+}
+
+.formulario-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.formulario-contacto label {
+    color: #44345C;
+    font-weight: bold;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #79CFC5;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    outline: none;
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    border-color: #44345C;
+}
+
+.formulario-contacto textarea {
+    resize: vertical;
+}
+
+.boton-enviar {
+    margin-top: 10px;
+    padding: 14px;
+    background-color: #F18FA8;
+    color: #44345C;
+    border: 2px solid #44345C;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.boton-enviar:hover {
+    background-color: #F8D66D;
+    transform: translateY(-3px);
+}
+
+.contacto-info {
+    color: #44345C;
+    line-height: 1.8;
+}
+
+.contacto-info h3 {
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.contacto-info p {
+    margin-bottom: 15px;
+}
+
+.contacto-decoracion {
+    margin-top: 35px;
+    padding: 20px;
+    background-color: #79CFC5;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.contacto-decoracion span {
+    font-size: 65px;
+}
+
+#respuesta-formulario {
+    color: #44345C;
+    font-weight: bold;
+}
+
+
+/* =================================
+   DISEÑO RESPONSIVE - TABLETS
+================================= */
+
+@media (max-width: 768px) {
+
+    /* ENCABEZADO */
+
+    .encabezado {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    .navegacion {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    /* PORTADA */
+
+    .portada {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .portada-texto {
+        max-width: 100%;
+    }
+
+    .portada h1 {
+        font-size: 36px;
+    }
+
+    .mascota {
+        padding: 30px;
+        font-size: 75px;
+    }
+
+    /* PRODUCTOS */
+
+    .seccion-menu {
+        padding: 60px 5%;
+    }
+
+    .contenedor-productos {
+    grid-template-columns: repeat(2, 280px);
+    gap: 25px;
+}
+
+    /* NOSOTROS */
+
+    .nosotros-contenido {
+        flex-direction: column;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .nosotros-imagen {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .nosotros-texto {
+        max-width: 100%;
+    }
+
+    /* CONTACTO */
+
+    .contacto-contenido {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =================================
+   DISEÑO RESPONSIVE - CELULARES
+================================= */
+
+@media (max-width: 480px) {
+
+    /* ENCABEZADO */
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .navegacion {
+        gap: 12px;
+    }
+
+    .navegacion a {
+        font-size: 14px;
+    }
+
+    /* PORTADA */
+
+    .portada {
+        padding: 45px 6%;
+        gap: 30px;
+    }
+
+    .portada h1 {
+        font-size: 30px;
+        margin: 20px 0 15px;
+    }
+
+    .portada p {
+        font-size: 15px;
+    }
+
+    .mascota {
+        width: 100%;
+        max-width: 280px;
+        padding: 25px;
+        font-size: 65px;
+    }
+
+    /* TITULOS */
+
+    .titulo-menu h2 {
+        font-size: 30px;
+    }
+
+    /* PRODUCTOS */
+
+    .producto {
+        width: 100%;
+        max-width: 320px;
+        .contenedor-productos {
+    grid-template-columns: 280px;
+    gap: 20px;
+}
+    }
+
+    /* CARRITO */
+
+    .seccion-carrito {
+        padding: 55px 15px;
+    }
+
+    .carrito-contenido {
+        padding: 18px;
+    }
+
+    #lista-carrito li {
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+    }
+
+    /* NOSOTROS */
+
+    .seccion-nosotros {
+        padding: 55px 6%;
+    }
+
+    .nosotros-imagen {
+        min-width: 0;
+        height: 280px;
+    }
+
+    .nosotros-imagen span {
+        font-size: 85px;
+    }
+
+    .nosotros-texto h2 {
+        font-size: 30px;
+    }
+
+    /* CONTACTO */
+
+    .seccion-contacto {
+        padding: 55px 6%;
+    }
+
+    .formulario-contacto,
+    .contacto-info {
+        padding: 20px;
+    }
+
+}
+
+/* SELECTOR DE SABORES */
+
+.selector-sabor {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+
+    background-color: var(--color-crema);
+    color: var(--color-violeta);
+
+    border: 2px solid var(--color-aqua);
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.selector-sabor:focus {
+    outline: 2px solid var(--color-rosa);
+}
+
+/* BOTÓN NAVIDEÑO */
+#boton-navidad {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: 2px solid var(--color-violeta);
+    border-radius: 25px;
+    background-color: var(--color-rosa);
+    color: var(--color-violeta);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#boton-navidad:hover {
+    transform: scale(1.05);
+}
+
+/* MODO NAVIDEÑO */
+.portada.navidad {
+    background-color: #C8E9E5;
+}
+
+.portada.navidad .mascota {
+    position: relative;
+}
+
+.portada.navidad .mascota::before {
+    content: "❄️  ✨  ❄️";
+    position: absolute;
+    top: 5%;
+    right: 0;
+    font-size: 28px;
+    pointer-events: none;
+}
+
+
+/* AJUSTES RESPONSIVE DEL MENU */
+
+/* TABLETS */
+@media (min-width: 481px) and (max-width: 768px) {
+    .contenedor-productos {
+        grid-template-columns: repeat(2, minmax(0, 280px));
+        gap: 25px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+    .contenedor-productos {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        padding: 0 15px;
+    }
+}
+
+.nosotros-imagen img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* NIEVE DEL MODO NAVIDEÑO */
+
+body.navidad::before,
+body.navidad::after {
+    content: "";
+    position: fixed;
+    top: -100%;
+    left: 0;
+    width: 100%;
+    height: 300%;
+    pointer-events: none;
+    z-index: 9999;
+    background-repeat: repeat;
+}
+
+body.navidad::before {
+    opacity: 0.65;
+    background-image:
+        radial-gradient(4px 4px at 20px 30px, white 50%, transparent 100%),
+        radial-gradient(3px 3px at 100px 80px, white 50%, transparent 100%),
+        radial-gradient(5px 5px at 180px 150px, white 50%, transparent 100%);
+    background-size: 200px 200px;
+    animation: nevada 12s linear infinite;
+}
+
+body.navidad::after {
+    opacity: 0.4;
+    background-image:
+        radial-gradient(3px 3px at 40px 60px, white 50%, transparent 100%),
+        radial-gradient(4px 4px at 140px 120px, white 50%, transparent 100%);
+    background-size: 250px 250px;
+    animation: nevada 18s linear infinite;
+}
+
+@keyframes nevada {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(33.33%);
+    }
+}
+
+/* Respetar la preferencia de movimiento reducido */
+
+@media (prefers-reduced-motion: reduce) {
+    body.navidad::before,
+    body.navidad::after {
+        animation: none;
+    }
+}
+
+/* BOTÓN VOLVER ARRIBA */
+
+#volver-arriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 50px;
+    height: 50px;
+
+    border: 2px solid var(--color-amarillo);
+    border-radius: 50%;
+
+    background-color: var(--color-violeta);
+    color: white;
+
+    font-size: 28px;
+    font-weight: bold;
+
+    cursor: pointer;
+    z-index: 1000;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: opacity 0.3s ease,
+                visibility 0.3s ease,
+                transform 0.3s ease,
+                background-color 0.3s ease;
+}
+
+/* ESTADO VISIBLE */
+
+#volver-arriba.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* EFECTO AL PASAR EL MOUSE */
+
+#volver-arriba:hover {
+    background-color: var(--color-aqua);
+    color: var(--color-violeta);
+    transform: translateY(-4px);
+}
+
+/* ACCESIBILIDAD */
+
+#volver-arriba:focus-visible {
+    outline: 3px solid var(--color-rosa);
+    outline-offset: 4px;
+}

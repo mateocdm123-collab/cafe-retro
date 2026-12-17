@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cafetería Retro</title>
+
+    <!-- Tipografías de Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="encabezado">
+
+        
+<div class="logo">
+    <img src="assets/imagens/tom.webp" alt="Tom">
+    <span>Café Retro</span>
+    <img src="assets/imagens/cup.png" alt="Cup">
+</div>
+
+
+        <nav class="navegacion">
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+    </header>
+
+    <!-- PRESENTACION PRINCIPAL -->
+    <main>
+
+        
+<section class="portada" id="inicio">
+
+    <div class="portada-texto">
+
+        <span class="etiqueta">UN RINCÓN PARA DISFRUTAR</span>
+
+        <h1>
+            ¡Un café, una sonrisa y un buen momento!
+        </h1>
+
+        <p>
+            Tu rincón favorito para disfrutar algo rico,
+            compartir momentos y darle un toque dulce a tu día.
+        </p>
+
+        <a href="#menu" class="boton-menu">
+            Descubrir el menú
+        </a>
+
+    </div>
+
+    <div class="mascota">
+
+        <img
+    id="imagen-tom"
+    src="assets/imagens/tom.webp"
+    alt="Tom, la mascota de Café Retro"
+>
+
+        <p id="saludo-tom">¡Hola! ¿Un cafecito?</p>
+
+        <button id="boton-navidad" type="button">
+            ¡Activar espíritu navideño! 🎄
+        </button>
+
+    </div>
+
+</section>
+
+
+        <!-- SECCIONES QUE COMPLETAREMOS DESPUÉS -->
+        
+<section class="seccion-menu" id="menu">
+
+    <div class="titulo-menu">
+        <span class="etiqueta">ALGO RICO TE ESPERA</span>
+        <h2>Nuestros favoritos</h2>
+        <p>Pequeños gustos que hacen grandes momentos.</p>
+    </div>
+
+    
+
+<div class="contenedor-productos">
+
+    <!-- PRODUCTO 1 -->
+    <article class="producto">
+        <div class="producto-imagen imagen-cafe">☕</div>
+
+        <div class="producto-info">
+            <h3>Cappuccino clásico</h3>
+            <p>Café espresso con leche cremosa y espuma.</p>
+            <span class="precio">$3.500</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Cappuccino clásico"
+                data-precio="3500">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+    <!-- PRODUCTO 2 -->
+    <article class="producto">
+        <div class="producto-imagen imagen-fria">🥤</div>
+
+        <div class="producto-info">
+            <h3>Frappuccino</h3>
+            <p>Café frío, hielo y una deliciosa crema.</p>
+            <span class="precio">$4.200</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Frappuccino"
+                data-precio="4200">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+    <!-- PRODUCTO 3 -->
+    <article class="producto">
+        <div class="producto-imagen imagen-dulce">🧇</div>
+
+        <div class="producto-info">
+            <h3>Waffles dulces</h3>
+            <p>Waffles acompañados de salsa de chocolate.</p>
+            <span class="precio">$4.800</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Waffles dulces"
+                data-precio="4800">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+    <!-- PRODUCTO 4 -->
+    <article class="producto">
+        <div class="producto-imagen imagen-dulce">🥐</div>
+
+        <div class="producto-info">
+            <h3>Medialunas</h3>
+            <p>Dos medialunas doradas, tiernas y recién horneadas.</p>
+            <span class="precio">$2.500</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Medialunas (2 unidades)"
+                data-precio="2500">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+    <!-- PRODUCTO 5 -->
+    <article class="producto">
+        <div class="producto-imagen imagen-cafe">🥐</div>
+
+        <div class="producto-info">
+            <h3>Croissant con dulce de leche</h3>
+            <p>Croissant dorado con un delicioso relleno de dulce de leche.</p>
+            <span class="precio">$3.500</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Croissant con dulce de leche"
+                data-precio="3500">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+    <!-- PRODUCTO 6: LICUADOS Y JUGOS -->
+    <article class="producto">
+        <div class="producto-imagen imagen-fria">🍹</div>
+
+        <div class="producto-info">
+            <h3>Licuados y jugos</h3>
+            <p>Bebidas frescas y naturales. ¡Elegí tu sabor favorito!</p>
+
+            <label for="selector-sabor">Seleccioná un sabor:</label>
+
+            <select class="selector-sabor" id="selector-sabor">
+                <option value="Jugo de naranja exprimida"
+                    data-precio="4000">
+                    Naranja exprimida
+                </option>
+
+                <option value="Licuado de frutos rojos"
+                    data-precio="4500">
+                    Frutos rojos
+                </option>
+
+                <option value="Jugo de naranja con maracuyá"
+                    data-precio="4500">
+                    Naranja con maracuyá
+                </option>
+            </select>
+
+            <span class="precio">Desde $4.000</span>
+
+            <button class="boton-agregar"
+                type="button"
+                data-nombre="Bebida seleccionada">
+                Agregar al carrito +
+            </button>
+        </div>
+    </article>
+
+</div>
+
+</section>
+
+<section class="seccion-carrito" id="carrito">
+
+    <div class="titulo-menu">
+        <span class="etiqueta">TU PEDIDO</span>
+        <h2>Mi carrito 🛒</h2>
+        <p>Todo lo que elegiste para disfrutar.</p>
+    </div>
+
+    <div class="carrito-contenido">
+
+        <ul id="lista-carrito">
+            <li class="carrito-vacio">
+                Todavía no agregaste productos.
+            </li>
+        </ul>
+
+        <div class="carrito-total">
+            <h3>Total: $<span id="total">0</span></h3>
+        </div>
+
+        <button id="vaciar-carrito" class="boton-vaciar">
+            Vaciar carrito
+        </button>
+
+    </div>
+
+</section>
+
+        
+<section class="seccion-nosotros" id="nosotros">
+
+    <div class="nosotros-contenido">
+
+    <div class="nosotros-imagen">
+    <img src="assets/imagens/cup.png" alt="Cup, nuestro personaje leyendo el libro de recuerdos de Café Retro">
+    <p>Un momento para vos</p>
+</div>
+
+
+        <div class="nosotros-texto">
+
+            <span class="etiqueta">NUESTRA HISTORIA</span>
+
+            <h2>Mucho más que un café 💛</h2>
+
+            <p>
+                Café Retro nació con una idea sencilla:
+                crear momentos para relajarse, compartir y disfrutar de algo rico
+            </p>
+
+            <p>
+                Nos inspiran los colores, la música y la magia
+                de los años 90. Por eso combinamos sabores ricos,
+                buena onda y un ambiente pensado para disfrutar
+                sin apuros.
+            </p>
+
+            <p>
+                Ya sea para arrancar el día, compartir una charla
+                o darte un gustito, siempre hay un lugar para vos.
+            </p>
+
+            <span class="frase-nosotros">
+                ¡Tu pausa favorita empieza acá!
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+        
+<section class="seccion-contacto" id="contacto">
+
+    <div class="titulo-menu">
+        <span class="etiqueta">ESTAMOS PARA VOS</span>
+        <h2>¡Hablemos! 💌</h2>
+        <p>¿Tenés alguna consulta? Nos encantaría escucharte.</p>
+    </div>
+
+    <div class="contacto-contenido">
+
+        
+
+<form
+    class="formulario-contacto"
+    action="https://formspree.io/f/xbgdnbgb"
+    method="POST"
+>
+
+    <input
+        type="hidden"
+        name="_subject"
+        value="Nueva consulta - Café Retro"
+    >
+
+    <label for="nombre">Tu nombre</label>
+    <input
+        type="text"
+        id="nombre"
+        name="nombre"
+        placeholder="¿Cómo te llamás?"
+        required
+    >
+
+    <label for="email">Tu correo electrónico</label>
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="ejemplo@correo.com"
+        required
+    >
+
+    <label for="mensaje">Tu mensaje</label>
+    <textarea
+        id="mensaje"
+        name="mensaje"
+        rows="5"
+        placeholder="Escribinos lo que quieras..."
+        required
+    ></textarea>
+
+    <button type="submit" class="boton-enviar">
+        Enviar mensaje ✉️
+    </button>
+
+</form>
+
+
+
+        <div class="contacto-info">
+
+            <h3>Encontranos ☕</h3>
+
+            <p>📍 Dirección: Avenida del Café 123</p>
+            <p>🕒 Lunes a sábados: 8:00 a 20:00</p>
+            <p>📧 hola@caferetro.com</p>
+
+            <div class="contacto-decoracion">
+                <span>☕</span>
+                <p>Un cafecito siempre viene bien.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+    </main>
+
+    
+<!-- PIE DE PAGINA -->
+<footer class="pie-pagina">
+
+    <div class="personajes-footer">
+    <img
+        src="assets/imagens/personajes-footer.png"
+        alt="Tom y France despidiéndose de los visitantes de Café Retro"
+    >
+</div>
+
+    <h3>¡Gracias por compartir un ratito con nosotros!</h3>
+
+    <p>© 2026 Café Retro - Un café, muchos momentos.</p>
+
+    <span class="detalle-footer">Hecho con mucho cariño ☕</span>
+
+</footer>
+<!-- BOTÓN VOLVER ARRIBA -->
+<button id="volver-arriba" aria-label="Volver al inicio">
+    ↑
+</button>
+<script src="app.js"></script>
+</body>
+</html>
+
